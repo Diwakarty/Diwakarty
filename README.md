@@ -5,13 +5,13 @@
 
 <!-- About -->
 <p align="center">
-  I work at the intersection of Artificial Intelligence, Machine Learning, and intelligent automation.<br/>
-  I build AI systems that understand, summarize, plan, and solve real-world problems.<br/>
-  I explore neural networks, LLM tooling, cloud-based AI deployments, and modern ML workflows.<br/>
+  I work at the intersection of Cybersecurity, Artificial Intelligence, and applied Machine Learning.<br/>
+  My primary focus is building secure, reliable systems while exploring how ML can enhance automation and decision-making.<br/>
+  I work with Python, security tooling, neural networks, data pipelines, and modern ML workflows.<br/>
   <br/>
-  I also come from a strong offensive security background — I’ve broken systems, built red-team tools,<br/>
-  and understood how software fails so I can design AI systems that don’t.<br/>
-  Security sharpened my mindset. AI defines my direction.
+  I come from a strong offensive security background — I’ve analyzed system failures, built red-team tooling,<br/>
+  and learned how software breaks, so I can help design intelligent systems that are robust by default.<br/>
+  Security shapes my thinking. AI expands my toolkit.
 </p>
 
 <!-- Glitch Divider -->
